@@ -1,9 +1,9 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.5.0",
-    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.5.0.apk",
-    "sha256":  "5d67035d85f3e9178c9c5658c946c3ca5bbf0847be1e499a1e9b4946fed17920",
-    "size":  78389,
-    "notes":  "1. 新增 Open-AutoGLM 同款「视觉 AI 识屏引擎」（支持免费智谱 glm-4v-flash / 百炼 Qwen-VL / 自定义接口），通过无障碍截屏+视觉定位彻底破解微信 8.0.52+ 节点屏蔽！\n2. 微信找不到节点时自动切视觉睁眼看图操作，支持模糊找人、自动切键盘填字与防误发保护。\n3. 未配置视觉 Key 时同步修复微信冷启动过快点击落空的问题，并自动复制搜索词到剪贴板。",
-    "updatedAt":  "2026-12-20 15:51:03"
+    "versionCode":  7,
+    "versionName":  "1.5.1",
+    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.5.1.apk",
+    "sha256":  "98a95f629461f685972bdc2979c20d6f19cff7e6246815ead5784efe184e8993",
+    "size":  82485,
+    "notes":  "1. 新增 Google Gemini 视觉 AI 一键预设（支持 gemini-2.5-flash / gemini-2.0-flash），并为 2.5 Flash 自动关闭多余思考、放宽输出长度防止 JSON 截断。\n2. 新增 API Key 与协议全自动识别：粘贴智谱/Gemini/阿里百炼 Key 点保存即自动填入对应接口与模型，且不覆盖你的自定义国内中转站/Cloudflare 反代域名。\n3. 同时原生支持 OpenAI 兼容（/chat/completions）与 Google 原生（:generateContent）双协议及域名路径自动补全。",
+    "updatedAt":  "2026-12-20 16:03:57"
 }
