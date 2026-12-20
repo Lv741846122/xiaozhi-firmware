@@ -1,9 +1,9 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.5.1",
-    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.5.1.apk",
-    "sha256":  "98a95f629461f685972bdc2979c20d6f19cff7e6246815ead5784efe184e8993",
+    "versionCode":  8,
+    "versionName":  "1.6.0",
+    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.6.0.apk",
+    "sha256":  "ed161371d4f894733d3489d4e5ebb8387f464ab3942dc46f54c4850f36d68a19",
     "size":  82485,
-    "notes":  "1. 新增 Google Gemini 视觉 AI 一键预设（支持 gemini-2.5-flash / gemini-2.0-flash），并为 2.5 Flash 自动关闭多余思考、放宽输出长度防止 JSON 截断。\n2. 新增 API Key 与协议全自动识别：粘贴智谱/Gemini/阿里百炼 Key 点保存即自动填入对应接口与模型，且不覆盖你的自定义国内中转站/Cloudflare 反代域名。\n3. 同时原生支持 OpenAI 兼容（/chat/completions）与 Google 原生（:generateContent）双协议及域名路径自动补全。",
-    "updatedAt":  "2026-12-20 16:03:57"
+    "notes":  "1. 彻底修复微信 8.0.52+ 因暴露底部 4 个 Tab 导致跳过视觉 AI 的核心 BUG：配置视觉 AI 后操作微信 100% 自动睁眼看屏执行！\n2. 新增语音同音错别字智能容错（如听成“包贝/宝备”也能直接认出“我的小宝贝”）+ 连续重复点击熔断器 + 新指令秒抢占，彻底杜绝死循环与卡死。\n3. 截屏优化提速并新增「一句话万能视觉控机（do_task）」与微信视觉看屏读消息，配合 ESP32 1.0.10 异步免阻塞，全链路流畅不卡顿！",
+    "updatedAt":  "2026-12-20 16:23:29"
 }
