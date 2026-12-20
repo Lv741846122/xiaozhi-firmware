@@ -1,9 +1,9 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.8.0",
-    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.8.0.apk",
-    "sha256":  "5fb79f93aad0a701f3e895084caafcad71d4a3be76264c3b065cdf5f64e4d524",
-    "size":  102968,
-    "notes":  "1. 彻底解决从初版遗留的「剪贴板已复制文字但未放进微信搜索框」顽疾：新增 5 级必达上屏引擎（修复漏扫输入法与系统浮窗 BUG，自动点击小米/搜狗输入法顶栏剪贴板胶囊、全窗口粘贴气泡及视觉 AI 精准点粘贴兜底）。\n2. 从根源攻克「小智语音听错同音字导致搜不到人」（如把「宝贝憨憨」听成「宝贝涵涵」）：内置 4000+ 汉字拼音引擎，微信搜索默认采用原生全拼检索（baobeihanhan 同时命中宝贝憨憨与宝贝涵涵），且新增「⭐ 常用微信联系人防错字词典」支持同音及前后鼻音 0 秒自动纠偏！",
-    "updatedAt":  "2026-12-20 16:52:06"
+    "versionCode":  11,
+    "versionName":  "1.9.0",
+    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.9.0.apk",
+    "sha256":  "c626ee6d7f531c6d958282b4f4262b0596c984457d3c23df2309383db142a658",
+    "size":  111159,
+    "notes":  "支持应用内一键联网检查与自动更新；支持12款主流App极速搜索与双向主动连接小智。",
+    "updatedAt":  "2026-12-20 18:07:40"
 }
