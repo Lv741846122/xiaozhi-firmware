@@ -1,9 +1,9 @@
 {
     "versionCode":  6,
     "versionName":  "1.5.0",
-    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge.apk",
+    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge-1.5.0.apk",
     "sha256":  "5d67035d85f3e9178c9c5658c946c3ca5bbf0847be1e499a1e9b4946fed17920",
     "size":  78389,
     "notes":  "1. 新增 Open-AutoGLM 同款「视觉 AI 识屏引擎」（支持免费智谱 glm-4v-flash / 百炼 Qwen-VL / 自定义接口），通过无障碍截屏+视觉定位彻底破解微信 8.0.52+ 节点屏蔽！\n2. 微信找不到节点时自动切视觉睁眼看图操作，支持模糊找人、自动切键盘填字与防误发保护。\n3. 未配置视觉 Key 时同步修复微信冷启动过快点击落空的问题，并自动复制搜索词到剪贴板。",
-    "updatedAt":  "2026-12-20 15:49:09"
+    "updatedAt":  "2026-12-20 15:51:03"
 }
