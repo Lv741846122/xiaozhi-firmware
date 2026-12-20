@@ -1,0 +1,9 @@
+{
+    "versionCode":  5,
+    "versionName":  "1.4.0",
+    "url":  "https://lv741846122.github.io/xiaozhi-firmware/android/xiaozhi-bridge.apk",
+    "sha256":  "2d07cbd9faf580f0ba0df31b7bb253147a6a2b8b91648d037aa0aa95133e4263",
+    "size":  70197,
+    "notes":  "1. 新增应用内一键联网检查与自动更新（告别手动下载）\n2. 支持拼多多/抖音/淘宝等12款主流App 0.3秒极速搜\n3. 支持手机主动连接小智与微信模糊找人",
+    "updatedAt":  "2026-12-20 15:33:53"
+}
